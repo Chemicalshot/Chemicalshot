@@ -26,7 +26,7 @@
 
  <p align="center"><img width="2048" height="1394" alt="image" src="https://github.com/user-attachments/assets/7b8fe0e8-e765-4740-8c96-111030d60661" />
 
-<p align="center">other names I go by or get called other than Awze: Wemmbu, Chem, Wemm, Wemmy, KFC, Spoke, Spokeishere, Stormz or Dol9hin
+<p align="center">other names I go by or get called other than Awze: Wemmbu, Burger, Chem, Wemm, Wemmy, KFC, Spoke, Spokeishere, Stormz or Dol9hin
   
 
 
