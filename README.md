@@ -27,7 +27,7 @@
  <p align="center"><img width="274" height="152" alt="image" src="https://github.com/user-attachments/assets/fbc804ae-db2e-4470-ad00-0063697ab1e1" />
 
 
-<p align="center">Offically Pony Towns Wemmbu! thank you to the. like, 18 accounts that have me as pt's wemmbu!
+<p align="center">h
   
 
 
