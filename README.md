@@ -52,7 +52,7 @@ AND friends w no github, hmu if you wanna be added I have so many of u chungies 
  
 
 <p align="center">
-  <img src="https://64.media.tumblr.com/07d5f05da7fccd4df7b275f987e369b2/6df6b493605550f3-f7/s640x960/d9b7f95de1d93de6144352af13af9973d27c8737.gifv">
+  <img src="https://64.media.tumblr.com/075ff54278f1d06f1711ac698a39195c/365d6066bd81cebc-e4/s400x600/f6204727f8e83310435dcb9f1871c7e100c563a4.gifv" alt="GIF">
 </p>
 
 
