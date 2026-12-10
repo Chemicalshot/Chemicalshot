@@ -23,11 +23,12 @@
 </p>
 
 
- <p align="center">okay rakviyemity
- <p align="center"><img width="274" height="152" alt="image" src="https://github.com/user-attachments/assets/fbc804ae-db2e-4470-ad00-0063697ab1e1" />
+ <p align="center">official wemmbu of pt as being pt's wemmbu on 18 accounts
+ <p align="center"><img width="1500" height="1500" alt="image" src="https://github.com/user-attachments/assets/a75c3339-f21b-4bf1-a287-ff91b7999401" />
 
 
-<p align="center">h
+
+<p align="center">what the poopity do i put here
   
 
 
