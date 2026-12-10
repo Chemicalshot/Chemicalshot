@@ -23,8 +23,10 @@
 </p>
 
 
- <p align="center">official wemmbu of pt as being pt's wemmbu on 18 accounts
- <p align="center"><img width="1500" height="1500" alt="image" src="https://github.com/user-attachments/assets/a75c3339-f21b-4bf1-a287-ff91b7999401" />
+ <p align="center">reminder I befriend anyone unless ur on my dni's or we aint on good terms or ion vibe w you
+<p align="center">
+  <img src="https://64.media.tumblr.com/4096aead486e4e8a9bd59130ab1a6223/7b153b52bff95ae5-4a/s2048x3072/a50008712b8d04ce238d66bc45759d42fe4bdf05.gifv">
+</p>
 
 
 
