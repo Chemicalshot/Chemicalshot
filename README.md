@@ -24,13 +24,12 @@
 
 
  <p align="center">reminder I befriend anyone unless ur on my dni's or we aint on good terms or ion vibe w you
-<p align="center">
-  <img src="https://64.media.tumblr.com/4096aead486e4e8a9bd59130ab1a6223/7b153b52bff95ae5-4a/s2048x3072/a50008712b8d04ce238d66bc45759d42fe4bdf05.gifv">
-</p>
+<p align="center"><img width="400" height="242" alt="image" src="https://github.com/user-attachments/assets/4a2f0183-9c33-4667-9998-4e853ee660a9" />
 
 
 
-<p align="center">pony towns official wemmbu as being him on 19 accounts hhh
+
+<p align="center">the kitty spoke art belongs to me, do NOT use.
   
 
 
@@ -51,9 +50,7 @@ AND friends w no github, hmu if you wanna be added I have so many of u chungies 
 </details>
  
 
-<p align="center">
-  <img src="https://64.media.tumblr.com/075ff54278f1d06f1711ac698a39195c/365d6066bd81cebc-e4/s400x600/f6204727f8e83310435dcb9f1871c7e100c563a4.gifv" alt="GIF">
-</p>
+
 
 
 
