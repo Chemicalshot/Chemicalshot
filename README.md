@@ -24,7 +24,8 @@
 
 
  <p align="center">reminder I befriend anyone unless ur on my dni's or we aint on good terms or ion vibe w you
-<p align="center"><img width="400" height="242" alt="image" src="https://github.com/user-attachments/assets/4a2f0183-9c33-4667-9998-4e853ee660a9" />
+<p align="center"><img width="1439" height="1051" alt="image" src="https://github.com/user-attachments/assets/857a9136-e36b-41f5-8bd4-21b9991e8603" />
+
 
 
 
