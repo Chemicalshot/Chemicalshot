@@ -24,19 +24,9 @@
 
 
  <p align="center">reminder I befriend anyone unless ur on my dni's or we aint on good terms or ion vibe w you
-<p align="center"><img width="1200" height="1200" alt="image" src="https://github.com/user-attachments/assets/2f046422-5e51-4667-8276-d3b372d1abb7" />
 
-
-
-
-
-
-<p align="center">h
-  
-
-
- <details>
-      <summary> Click to see my trio, party, closest friends and other oomfies! </summary>
+   <details>
+      <summary> friends </summary>
 
 
 
@@ -50,6 +40,18 @@ oomfs :  [Furina](https://github.com/putmetorestimnotyourstosave) [Noah](https:/
 
 AND friends w no github, hmu if you wanna be added I have so many of u chungies added :P
 </details>
+<p align="center"><img width="1200" height="1200" alt="image" src="https://github.com/user-attachments/assets/2f046422-5e51-4667-8276-d3b372d1abb7" />
+
+
+
+
+
+
+<p align="center">h
+  
+
+
+
  
 
 
