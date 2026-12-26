@@ -25,10 +25,10 @@
 
  <p align="center">reminder I befriend anyone unless ur on my dni's or we aint on good terms or ion vibe w you
 
-   <details>
-      <summary> friends </summary>
+<details>
+<summary><div align="center">friends</div></summary>
 
-
+<div align="center">
 
 my GOATED trio : [Emby](https://github.com/Iiquidsmooth)  and [Merisz](https://github.com/deadbridewalking)
 
@@ -38,9 +38,16 @@ closest friends ^_^: [Sam](https://github.com/oddyseyduo) [Michael](https://gith
 
 oomfs :  [Furina](https://github.com/putmetorestimnotyourstosave) [Noah](https://github.com/IHASAFACE-LULZ) [Verity](https://github.com/verjty) [Zack](https://github.com/zackingaround) [infinitelygrey](https://github.com/infinitelygrey) [Pei](https://github.com/iloveoishisomuch) [Sexual5](https://github.com/sexual5) [Bipperism](https://github.com/bipperism) [sl3epz](https://github.com/sl3epzz) [Larpchan](https://github.com/larpchan) [Lawrie](https://github.com/LAWRlE) [Angel](https://github.com/bl00mingNightshade) [Laxie](https://github.com/Lax1e) [MILES](https://github.com/42-MILES) [WoundedRibbons](https://github.com/Mystreeted) [Kaz](https://github.com/poisonedRitual) [Sixteen](https://github.com/YourMyReality) [Avery](https://github.com/wickedirene) [Dummy](https://github.com/1x1x1x1-HATRED) [Acx](https://github.com/AcxerSonnellino) [Dr Vanta](https://github.com/dr-vanta) [Aven](https://github.com/avenueq) [Sem](https://github.com/obscne) [Alexei](https://github.com/inmynewlife) [Willow](https://github.com/toastedmarshmellows)   [Subspace](https://github.com/SUBSP4CE) [Aspen](https://github.com/carcrashxoxo) [Chen](https://github.com/GeometryRaid) [Axer](https://github.com/axercist) [Yweal](https://github.com/ProiiProii) [INJECTIONSHOT](https://github.com/INJECTIONSHOT) [Migraine](https://github.com/thegiftofrebirth) [Nyanmare](https://github.com/nyanmare) [Raja](https://github.com/wonderlandraja) [Milo](https://github.com/emariyaoi) [Killer](https://github.com/An0therAn0maly) [Nero](https://github.com/PlanticNurii) [Zix](https://github.com/magicalprincess) [Planet](https://github.com/PLANETLORDD)  [Luna](https://github.com/Princ3ssLuna) [K1R5(larp)](https://github.com/K1R5MM5N) [Jay](https://github.com/deviousduoz) [Hell](https://github.com/2oIIux) [Flowersan](https://github.com/flowersan02) [Camrapid](https://github.com/camrynrapidd) [Yui](https://github.com/YU1RZH3NDETAR1) [novem](https://github.com/darliedoII) [kang](https://github.com/pupkang) [mikaw](https://github.com/pupmikaw) [fufu](https://github.com/artfufu) [sol](https://github.com/solfies) [Oai](https://github.com/oaiis) [deepaffection](https://github.com/deepaffection)
 
-AND friends w no github, hmu if you wanna be added I have so many of u chungies added :P
+</div>
+
 </details>
-<p align="center"><img width="1200" height="1200" alt="image" src="https://github.com/user-attachments/assets/2f046422-5e51-4667-8276-d3b372d1abb7" />
+
+
+<p align="center"><img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/64e53c58-80f8-4e15-b7b4-4922fa3c7d3b" />
+<p align="center"><img width="98" height="53" alt="image" src="https://github.com/user-attachments/assets/8ae5588d-9c53-4585-beca-c7b4841564db" />
+<p align="center"><img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/69b677a0-773e-49df-a4ca-a16ab5c60da8" />
+
+
 
 
 
