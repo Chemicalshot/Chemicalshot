@@ -53,7 +53,7 @@ oomfs :  [Furina](https://github.com/putmetorestimnotyourstosave) [Noah](https:/
 
 
 
-<p align="center">Pick up the phone, pick up the phone, why are my kids not home?
+<p align="center">You don't know what "alone" really means, do you? The world took everything from me and just- left us behind. And kept marching on. Sophie is all I have left.. and I don't even know what to do with her anymore. I can't do anything but push her away. And hurt her. So, some mother that makes me, huh..?
   
 
 
