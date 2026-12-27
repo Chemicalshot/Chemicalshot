@@ -43,7 +43,7 @@ oomfs :  [Furina](https://github.com/putmetorestimnotyourstosave) [Noah](https:/
 </details>
 
 
-<p align="center"><img width="540" height="405" alt="tumblr_bcdc1f3409598ba46078aed7a7abf9c5_ab28080c_540" src="https://github.com/user-attachments/assets/19f24684-3f72-4234-a6cd-c90520073c16" />
+<p align="center"><img width="526" height="380" alt="b2f22dc51748742a95da5d0549d81a0c3c93e19b" src="https://github.com/user-attachments/assets/3f614cfd-5842-4d73-a7bf-c3b1550bca2d" />
 
 
 
@@ -53,7 +53,8 @@ oomfs :  [Furina](https://github.com/putmetorestimnotyourstosave) [Noah](https:/
 
 
 
-<p align="center">You don't know what "alone" really means, do you? The world took everything from me and just- left us behind. And kept marching on. Sophie is all I have left.. and I don't even know what to do with her anymore. I can't do anything but push her away. And hurt her. So, some mother that makes me, huh..?
+
+<p align="center">Oh.. what would I do without you?
   
 
 
