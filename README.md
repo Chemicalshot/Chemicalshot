@@ -43,7 +43,7 @@ oomfs :  [Furina](https://github.com/putmetorestimnotyourstosave) [Noah](https:/
 </details>
 
 
-<p align="center"><img width="526" height="380" alt="b2f22dc51748742a95da5d0549d81a0c3c93e19b" src="https://github.com/user-attachments/assets/3f614cfd-5842-4d73-a7bf-c3b1550bca2d" />
+<p align="center"><img width="257" height="145" alt="tumblr_503b9729238f9b57cb79d2c02fa86d4c_b1f01ea1_400" src="https://github.com/user-attachments/assets/6481781b-9a5b-4374-947f-285ee4f5d7ab" />
 
 
 
@@ -54,7 +54,8 @@ oomfs :  [Furina](https://github.com/putmetorestimnotyourstosave) [Noah](https:/
 
 
 
-<p align="center">Oh.. what would I do without you?
+
+<p align="center">A proper application of Ambrosia fixes a Lost Toon right up, though!
   
 
 
