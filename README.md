@@ -56,7 +56,7 @@ oomfs :  [Furina](https://github.com/putmetorestimnotyourstosave) [Noah](https:/
 
 
 
-<p align="center">A proper application of Ambrosia fixes a Lost Toon right up, though!
+<p align="center">semi guarding sams spot until hes back sam i f*cking miss you we all do
   
 
 
