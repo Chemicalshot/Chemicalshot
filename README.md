@@ -43,10 +43,11 @@ oomfs :  [Furina](https://github.com/putmetorestimnotyourstosave) [Noah](https:/
 </details>
 
 
-<p align="center"><img width="712" height="400" alt="tumblr_d5ec747a8738544389d8705608f2242b_cbe4cf5a_1280" src="https://github.com/user-attachments/assets/10d275c5-6564-4cb4-a495-30c5b7258f28" />
+<p align="center"><img width="354" height="346" alt="tumblr_809088f978976f63576f0dc2952b825e_f6027e23_400" src="https://github.com/user-attachments/assets/ee462843-cbcb-45ac-913e-615cdfbe3b27" />
 
 
-<p align="center">I dont hate susan woodings i love her the photo of her is breaking because shes too moe
+
+
 
 
 
