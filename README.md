@@ -58,7 +58,7 @@ oomfs :  [Furina](https://github.com/putmetorestimnotyourstosave) [Noah](https:/
 
 
 
-
+<p align="center">other note since i been alarmed this is happening please dont be parasocial and weird towards me please dont idolize me or be weird treat me normally and DONT cover my friends just to cuddle next to me thank u
 
 
 
