@@ -43,7 +43,8 @@ oomfs :  [Furina](https://github.com/putmetorestimnotyourstosave) [Noah](https:/
 </details>
 
 
-<p align="center"><img width="482" height="236" alt="Screenshot 2026-12-31 145306" src="https://github.com/user-attachments/assets/dada4e75-c357-40a4-ad42-9c58824f5ea1" />
+<p align="center"><img width="495" height="493" alt="tumblr_ca293c9a72bb8081c638d68843d6c8b9_1e3f2c59_500" src="https://github.com/user-attachments/assets/0c0d113e-e9a8-4e3b-aac2-4897e29dba7b" />
+
 
 
 
